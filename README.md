@@ -98,6 +98,33 @@ An intelligent video question-answering assistant designed to help users interac
 
 **Status:** In Development
 
+### 🏦 Bank Liquidity Anomaly Detection System
+
+An end-to-end machine learning system designed to detect unusual patterns in banking transactions using unsupervised learning and advanced time-series feature engineering.
+
+**Key Highlights:**
+
+- 📊 Hourly transaction analysis and liquidity anomaly detection.
+- 🤖 Model comparison using Isolation Forest, One-Class SVM and Local Outlier Factor (LOF).
+- ⚙️ Advanced feature engineering using lag features, rolling statistics and cyclic time encoding.
+- 🧠 Dynamic history buffer maintaining the last 50 transaction values for realistic feature generation.
+- 📈 Exploratory data analysis and cross-model agreement analysis.
+- 🌐 Interactive Streamlit application for real-time anomaly predictions.
+- 💰 Financial risk analytics and unusual transaction identification.
+
+**Technologies:**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+**Domain:** Artificial Intelligence | Financial Analytics | Unsupervised Machine Learning | Time-Series Analysis
+
+**Status:** Implemented
+
 ### 🏥 Rasayu AI
 
 AI-powered medical prescription information extraction using OCR, Named Entity Recognition and Large Language Models.
